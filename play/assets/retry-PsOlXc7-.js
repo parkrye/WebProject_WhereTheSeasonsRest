@@ -1,0 +1,1 @@
+import{n as e}from"./preload-helper-DXqgba3h.js";var t={ko:`다시 시도`,ja:`やり直す`,zh:`重试`,en:`Try again`};function n(){document.body.innerHTML=``;let n=document.createElement(`button`);n.className=`boot-retry`,n.title=t[e],n.textContent=`↻ `+t[e],n.onclick=()=>location.reload(),document.body.appendChild(n)}export{n as t};

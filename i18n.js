@@ -1,5 +1,5 @@
 // 배포 사이트 문구 (한국어 · 日本語 · 中文 · English)
-// 게임 안은 글자가 없고, 이 사이트만 말로 안내함
+// 게임 안의 글도 같은 4개 언어(타이틀 · 설정에서 고름)
 window.I18N = {
   // =====================================================================
   ko: {
@@ -10,7 +10,7 @@ window.I18N = {
     footer: { notice: '동방 Project(上海アリス幻樂団) 2차 창작 팬 게임', releases: '내려받기(릴리스)', top: '맨 위로' },
     home: {
       docTitle: '동방일일담 · Where the Seasons Rest',
-      tag: '동방 Project 2차 창작 팬게임 — 글자 없는 2D 픽셀 생활 시뮬레이션',
+      tag: '동방 Project 2차 창작 팬게임 — 환상향 사람들과 이야기하며 지내는 2D 픽셀 생활 시뮬레이션',
       play: '브라우저에서 플레이',
       zip: '오프라인용 내려받기',
       ver: '버전',
@@ -31,9 +31,9 @@ window.I18N = {
     controls: {
       docTitle: '조작법 · 동방일일담',
       h1: '조작법',
-      lead: '게임 안에는 글자가 없습니다. 이 페이지에서 키와 화면 단추가 무엇을 하는지 정리했습니다.',
+      lead: '이 페이지에서 키와 화면 단추가 무엇을 하는지 정리했습니다.',
       toc: { kb: '키보드', mouse: '마우스', touch: '터치', hud: '화면 단추', menu: '메뉴', tips: '알아 두면 좋은 것' },
-      sum: { kb: '걷기·행동·핫바·가방 등 키 배치', mouse: '클릭으로 걷고 말 걸기', touch: '휴대폰·태블릿에서 끌기와 손 단추', hud: '화면 네 귀퉁이의 숫자와 단추', menu: '저장·사진·전체 화면·내보내기', tips: '자동 저장, 길 안내, 그림 설명' },
+      sum: { kb: '걷기·행동·핫바·가방 등 키 배치', mouse: '클릭으로 걷고 말 걸기', touch: '휴대폰·태블릿에서 끌기와 손 단추', hud: '화면 네 귀퉁이의 숫자와 단추', menu: '저장·사진·전체 화면·내보내기', tips: '자동 저장, 길 안내, 단추 이름' },
       kbH: '키보드',
       kb: [
         ['W A S D | ↑ ← ↓ →', '걷기'],
@@ -54,7 +54,7 @@ window.I18N = {
         ['클릭 (바로 옆 칸)', '그 칸에 행동'],
         ['클릭 (사람·동물)', '다가가서 말 걸기 · 돌보기 (사람은 그동안 기다려 줌)'],
         ['휠', '핫바 칸 넘기기'],
-        ['단추 위에 올리기', '그 단추가 하는 일을 그림 말풍선으로 보여 줌'],
+        ['단추 위에 올리기', '그 단추의 이름을 보여 줌'],
       ],
       touchH: '터치 (휴대폰 · 태블릿)',
       touch: [
@@ -62,7 +62,7 @@ window.I18N = {
         ['✋', '오른쪽 아래 손 단추', '앞에 있는 것에 행동'],
         ['🧰', '핫바 칸 누르기', '도구·물건 고르기'],
       ],
-      touchMore: ['사람·동물이나 땅을 톡 누르면 마우스 클릭과 같습니다.', '화면 단추를 길게 누르면 그림 설명이 나옵니다.', '처음 하는 날 화면에 이 세 가지가 그림 카드로 한 번 나옵니다.'],
+      touchMore: ['사람·동물이나 땅을 톡 누르면 마우스 클릭과 같습니다.', '화면 단추를 길게 누르면 이름이 나옵니다.', '처음 하는 날 화면에 이 세 가지가 그림 카드로 한 번 나옵니다.'],
       hudH: '화면 단추',
       hudLeft: '왼쪽 위',
       hudLeftList: ['계절 · 날짜 · 날씨 · 시각', '가진 돈', '지금 해 볼 일 (그림 카드)', '약속 · 할 일과 남은 시간'],
@@ -90,9 +90,9 @@ window.I18N = {
       lead: '환상향 인간 마을의 한 소녀가 별똥별에 빈 소원으로 평온한 일상을 살게 됩니다. 정해진 목표 없이 하루하루를 보내는 게임입니다.',
       sections: [
         { id: 'start', em: '🌱', h: '시작하기', sum: '타이틀 단추와 첫날', p: [
-          '타이틀의 그림 단추 넷: 새싹 = 새로 시작, 책 = 이어 하기, 톱니 = 설정, 달과 이불 = 끄기.',
+          '타이틀의 단추 넷: 새로 시작, 이어 하기, 설정, 끝내기.',
           '새로 시작하면 짧은 오프닝 뒤 내 모습을 꾸미고 첫 아침을 맞습니다. 첫날에는 해 볼 일이 그림 카드로, 가야 할 곳이 발자국으로 안내됩니다.',
-          '게임 안에는 글자가 없습니다. 대화·안내·메뉴는 그림, 표정 말풍선, 몸짓, 숫자로 이루어집니다.',
+          '대화·안내·메뉴는 한국어·일본어·중국어(간체)·영어로 볼 수 있고, 그림과 표정 말풍선, 몸짓이 함께 나옵니다. 처음에는 브라우저 언어를 따르고, 설정에서 바꿀 수 있습니다.',
         ] },
         { id: 'day', em: '☀️', h: '하루와 계절', sum: '시간, 계절, 기운과 잠', p: [
           '시간은 계속 흐릅니다. 봄·여름·가을·겨울이 각 28일이고, 계절과 날씨에 따라 자라는 작물, 잡히는 물고기, 주울 수 있는 것, 사람들의 하루가 달라집니다.',
@@ -161,7 +161,7 @@ window.I18N = {
     footer: { notice: '東方Project(上海アリス幻樂団)二次創作ファンゲーム', releases: 'ダウンロード(リリース)', top: 'ページ上部へ' },
     home: {
       docTitle: '동방일일담 · Where the Seasons Rest',
-      tag: '東方Project二次創作ファンゲーム — 文字のない2Dドット絵生活シミュレーション',
+      tag: '東方Project二次創作ファンゲーム — 幻想郷の住人と語らって暮らす2Dドット絵生活シミュレーション',
       play: 'ブラウザでプレイ',
       zip: 'オフライン用ダウンロード',
       ver: 'バージョン',
@@ -182,9 +182,9 @@ window.I18N = {
     controls: {
       docTitle: '操作方法 · 동방일일담',
       h1: '操作方法',
-      lead: 'ゲーム内には文字がありません。キーと画面のボタンが何をするのか、このページにまとめました。',
+      lead: 'キーと画面のボタンが何をするのか、このページにまとめました。',
       toc: { kb: 'キーボード', mouse: 'マウス', touch: 'タッチ', hud: '画面のボタン', menu: 'メニュー', tips: '覚えておくと便利' },
-      sum: { kb: '歩く・アクション・ホットバー・かばんなどのキー配置', mouse: 'クリックで歩いたり話しかけたり', touch: 'スマホ・タブレットのドラッグと手のボタン', hud: '画面の四隅の数字とボタン', menu: 'セーブ・写真・全画面・エクスポート', tips: 'オートセーブ、道案内、絵の説明' },
+      sum: { kb: '歩く・アクション・ホットバー・かばんなどのキー配置', mouse: 'クリックで歩いたり話しかけたり', touch: 'スマホ・タブレットのドラッグと手のボタン', hud: '画面の四隅の数字とボタン', menu: 'セーブ・写真・全画面・エクスポート', tips: 'オートセーブ、道案内、ボタンの名前' },
       kbH: 'キーボード',
       kb: [
         ['W A S D | ↑ ← ↓ →', '歩く'],
@@ -205,7 +205,7 @@ window.I18N = {
         ['クリック(すぐ隣のマス)', 'そのマスにアクション'],
         ['クリック(人・動物)', '近づいて話しかける・世話をする(人はその間待ってくれる)'],
         ['ホイール', 'ホットバーの枠を切り替え'],
-        ['ボタンにカーソルを乗せる', 'そのボタンの役割を絵の吹き出しで表示'],
+        ['ボタンにカーソルを乗せる', 'そのボタンの名前を表示'],
       ],
       touchH: 'タッチ(スマホ・タブレット)',
       touch: [
@@ -213,7 +213,7 @@ window.I18N = {
         ['✋', '右下の手のボタン', '目の前のものにアクション'],
         ['🧰', 'ホットバーの枠をタップ', '道具・アイテムを選ぶ'],
       ],
-      touchMore: ['人・動物や地面をタップするとマウスのクリックと同じです。', '画面のボタンを長押しすると絵の説明が出ます。', '初めての日には、この3つが絵のカードで一度表示されます。'],
+      touchMore: ['人・動物や地面をタップするとマウスのクリックと同じです。', '画面のボタンを長押しすると名前が出ます。', '初めての日には、この3つが絵のカードで一度表示されます。'],
       hudH: '画面のボタン',
       hudLeft: '左上',
       hudLeftList: ['季節・日付・天気・時刻', '所持金', '今やってみること(絵のカード)', '約束・用事と残り時間'],
@@ -241,9 +241,9 @@ window.I18N = {
       lead: '幻想郷・人間の里の少女が、流れ星にかけた願いで穏やかな日常を送ることになります。決まった目標はなく、一日一日を過ごすゲームです。',
       sections: [
         { id: 'start', em: '🌱', h: 'はじめに', sum: 'タイトルのボタンと初日', p: [
-          'タイトルの絵のボタン4つ：芽 = はじめから、本 = つづきから、歯車 = 設定、月と布団 = 終了。',
+          'タイトルのボタン4つ：芽 = はじめから、本 = つづきから、歯車 = 設定、月と布団 = 終了。',
           'はじめからを選ぶと、短いオープニングのあと自分の姿を作り、最初の朝を迎えます。初日は、やってみることが絵のカードで、行き先が足あとで案内されます。',
-          'ゲーム内には文字がありません。会話・案内・メニューは、絵、表情の吹き出し、しぐさ、数字でできています。',
+          '会話・案内・メニューは日本語・韓国語・中国語(簡体字)・英語で表示でき、絵や表情の吹き出し、しぐさが添えられます。最初はブラウザの言語に合わせ、設定で変更できます。',
         ] },
         { id: 'day', em: '☀️', h: '一日と季節', sum: '時間、季節、元気と睡眠', p: [
           '時間は流れ続けます。春・夏・秋・冬がそれぞれ28日あり、季節と天気によって育つ作物、釣れる魚、拾えるもの、人々の一日が変わります。',
@@ -312,7 +312,7 @@ window.I18N = {
     footer: { notice: '东方Project(上海爱丽丝幻乐团)同人二次创作游戏', releases: '下载(发布页)', top: '回到顶部' },
     home: {
       docTitle: '동방일일담 · Where the Seasons Rest',
-      tag: '东方Project同人二次创作游戏 — 没有文字的2D像素生活模拟',
+      tag: '东方Project同人二次创作游戏 — 与幻想乡的居民交谈、一同生活的2D像素生活模拟',
       play: '在浏览器中游玩',
       zip: '离线版下载',
       ver: '版本',
@@ -333,9 +333,9 @@ window.I18N = {
     controls: {
       docTitle: '操作说明 · 동방일일담',
       h1: '操作说明',
-      lead: '游戏中没有文字。本页整理了各个按键和画面按钮的作用。',
+      lead: '本页整理了各个按键和画面按钮的作用。',
       toc: { kb: '键盘', mouse: '鼠标', touch: '触屏', hud: '画面按钮', menu: '菜单', tips: '小提示' },
-      sum: { kb: '行走・行动・快捷栏・背包等按键', mouse: '点击行走、与人交谈', touch: '手机・平板的拖动与手形按钮', hud: '画面四角的数字与按钮', menu: '存档・照片・全屏・导出', tips: '自动存档、指路、图画说明' },
+      sum: { kb: '行走・行动・快捷栏・背包等按键', mouse: '点击行走、与人交谈', touch: '手机・平板的拖动与手形按钮', hud: '画面四角的数字与按钮', menu: '存档・照片・全屏・导出', tips: '自动存档、指路、按钮名称' },
       kbH: '键盘',
       kb: [
         ['W A S D | ↑ ← ↓ →', '行走'],
@@ -356,7 +356,7 @@ window.I18N = {
         ['点击(相邻格子)', '对该格子行动'],
         ['点击(人物・动物)', '走过去交谈・照顾(人物会停下等你)'],
         ['滚轮', '切换快捷栏格子'],
-        ['鼠标悬停在按钮上', '用图画气泡显示该按钮的作用'],
+        ['鼠标悬停在按钮上', '显示该按钮的名称'],
       ],
       touchH: '触屏(手机・平板)',
       touch: [
@@ -364,7 +364,7 @@ window.I18N = {
         ['✋', '右下角的手形按钮', '对面前的东西行动'],
         ['🧰', '点击快捷栏格子', '选择工具・物品'],
       ],
-      touchMore: ['轻点人物・动物或地面，效果与鼠标点击相同。', '长按画面按钮会显示图画说明。', '第一天会用图卡显示一次这三种操作。'],
+      touchMore: ['轻点人物・动物或地面，效果与鼠标点击相同。', '长按画面按钮会显示其名称。', '第一天会用图卡显示一次这三种操作。'],
       hudH: '画面按钮',
       hudLeft: '左上',
       hudLeftList: ['季节・日期・天气・时间', '持有金钱', '现在可以尝试的事(图卡)', '约定・待办事项与剩余时间'],
@@ -392,9 +392,9 @@ window.I18N = {
       lead: '幻想乡人类村落的一位少女，向流星许下愿望，从此过上了平静的日常生活。游戏没有固定目标，就是一天一天地过日子。',
       sections: [
         { id: 'start', em: '🌱', h: '开始游戏', sum: '标题按钮与第一天', p: [
-          '标题画面的四个图画按钮：嫩芽 = 新游戏，书 = 继续，齿轮 = 设置，月亮与被子 = 退出。',
+          '标题画面的四个按钮：嫩芽 = 新游戏，书 = 继续，齿轮 = 设置，月亮与被子 = 退出。',
           '开始新游戏后，在简短的开场之后打扮自己的形象，迎来第一个早晨。第一天，可以尝试的事会以图卡显示，要去的地方会用脚印指引。',
-          '游戏中没有文字。对话・指引・菜单都由图画、表情气泡、动作和数字构成。',
+          '对话・指引・菜单支持中文(简体)・韩语・日语・英语，并配有图画、表情气泡和动作。首次运行时跟随浏览器语言，可在设置中更改。',
         ] },
         { id: 'day', em: '☀️', h: '一天与四季', sum: '时间、季节、体力与睡眠', p: [
           '时间不断流逝。春・夏・秋・冬各28天，作物、鱼、可采集的东西以及人们的日程都会随季节和天气而变化。',
@@ -463,7 +463,7 @@ window.I18N = {
     footer: { notice: 'A Touhou Project (Team Shanghai Alice) fan game', releases: 'Downloads (Releases)', top: 'Back to top' },
     home: {
       docTitle: '동방일일담 · Where the Seasons Rest',
-      tag: 'A Touhou Project fan game — a wordless 2D pixel-art life sim',
+      tag: 'A Touhou Project fan game — a 2D pixel-art life sim about talking and living with the people of Gensokyo',
       play: 'Play in your browser',
       zip: 'Download for offline play',
       ver: 'Version',
@@ -484,9 +484,9 @@ window.I18N = {
     controls: {
       docTitle: 'Controls · 동방일일담',
       h1: 'Controls',
-      lead: 'There is no text inside the game. This page lists what each key and on-screen button does.',
+      lead: 'This page lists what each key and on-screen button does.',
       toc: { kb: 'Keyboard', mouse: 'Mouse', touch: 'Touch', hud: 'On-screen buttons', menu: 'Menu', tips: 'Good to know' },
-      sum: { kb: 'Keys for walking, acting, the hotbar, your bag and more', mouse: 'Click to walk and talk', touch: 'Dragging and the hand button on phones and tablets', hud: 'The numbers and buttons around the screen', menu: 'Saving, photos, fullscreen, export', tips: 'Autosave, directions, picture hints' },
+      sum: { kb: 'Keys for walking, acting, the hotbar, your bag and more', mouse: 'Click to walk and talk', touch: 'Dragging and the hand button on phones and tablets', hud: 'The numbers and buttons around the screen', menu: 'Saving, photos, fullscreen, export', tips: 'Autosave, directions, button names' },
       kbH: 'Keyboard',
       kb: [
         ['W A S D | ↑ ← ↓ →', 'Walk'],
@@ -507,7 +507,7 @@ window.I18N = {
         ['Click an adjacent tile', 'Act on that tile'],
         ['Click a person or animal', 'Walk over and talk / tend to them (people wait for you)'],
         ['Wheel', 'Cycle hotbar slots'],
-        ['Hover a button', 'Shows what it does as a picture bubble'],
+        ['Hover a button', 'Shows its name'],
       ],
       touchH: 'Touch (phone & tablet)',
       touch: [
@@ -515,7 +515,7 @@ window.I18N = {
         ['✋', 'Hand button, bottom right', 'Act on what’s in front of you'],
         ['🧰', 'Tap a hotbar slot', 'Pick a tool or item'],
       ],
-      touchMore: ['Tapping a person, animal or the ground works like a mouse click.', 'Long-press an on-screen button for a picture explanation.', 'These three are shown once as picture cards on your first day.'],
+      touchMore: ['Tapping a person, animal or the ground works like a mouse click.', 'Long-press an on-screen button to see its name.', 'These three are shown once as picture cards on your first day.'],
       hudH: 'On-screen buttons',
       hudLeft: 'Top left',
       hudLeftList: ['Season, day, weather, time', 'Money', 'Something to try now (picture card)', 'Appointments / tasks and time left'],
@@ -543,9 +543,9 @@ window.I18N = {
       lead: 'A girl from Gensokyo’s Human Village wishes on a shooting star and is granted a peaceful everyday life. There is no set goal — you simply live one day at a time.',
       sections: [
         { id: 'start', em: '🌱', h: 'Getting started', sum: 'Title buttons and day one', p: [
-          'The four picture buttons on the title screen: sprout = new game, book = continue, gear = settings, moon and futon = quit.',
+          'The four buttons on the title screen: sprout = new game, book = continue, gear = settings, moon and futon = quit.',
           'A new game starts with a short opening, then you design your look and wake up to your first morning. On day one, things to try appear as picture cards and footprints lead the way.',
-          'There is no text in the game. Talk, hints and menus are made of pictures, emote bubbles, gestures and numbers.',
+          'Talk, hints and menus are available in English, Korean, Japanese and Simplified Chinese, alongside pictures, emote bubbles and gestures. The game starts in your browser’s language; change it in the settings.',
         ] },
         { id: 'day', em: '☀️', h: 'Days and seasons', sum: 'Time, seasons, energy and sleep', p: [
           'Time keeps flowing. Spring, summer, autumn and winter last 28 days each, and the season and weather change which crops grow, which fish bite, what you can forage, and how people spend their day.',
