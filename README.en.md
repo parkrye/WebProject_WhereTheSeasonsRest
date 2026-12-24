@@ -32,6 +32,7 @@ Please post in [Discussions](https://github.com/parkrye/WebProject_WhereTheSeaso
 
 ## Version
 
+- 0.1.16
 - 0.1.15
 - 0.1.14
 - 0.1.13
