@@ -8,7 +8,7 @@
   <a href="https://parkrye.github.io/WebProject_WhereTheSeasonsRest/"><b><img src="docs/img/ic/e_walk.png" width="20" height="20" alt=""> ブラウザでプレイ</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/parkrye/WebProject_WhereTheSeasonsRest/releases/latest"><img src="docs/img/ic/e_export.png" width="20" height="20" alt=""> オフライン用ダウンロード</a>
 </p>
-<p align="center">東方Project二次創作ファンゲーム — 幻想郷の住人と語らって暮らす2Dドット絵生活シミュレーション<br><sub>無料 · インストール不要 · PC・スマホ対応 · セーブはこのブラウザに保存 · バージョン 0.1.15</sub></p>
+<p align="center">東方Project二次創作ファンゲーム — 幻想郷の住人と語らって暮らす2Dドット絵生活シミュレーション<br><sub>無料 · インストール不要 · PC・スマホ対応 · セーブはこのブラウザに保存 · バージョン 0.1.17</sub></p>
 
 ## ガイド
 
@@ -32,6 +32,7 @@
 
 ## バージョン
 
+- 0.1.17
 - 0.1.16
 - 0.1.15
 - 0.1.14
