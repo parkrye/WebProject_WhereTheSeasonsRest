@@ -4,7 +4,7 @@
 
 # Controls
 
-There is no text inside the game. This page lists what each key and on-screen button does.
+This page lists what each key and on-screen button does.
 
 | | |
 |---|---|
@@ -13,4 +13,4 @@ There is no text inside the game. This page lists what each key and on-screen bu
 | <img src="../img/ic/e_hand.png" width="32" height="32" alt=""> | **[3. Touch](controls/touch.md)**<br>Dragging and the hand button on phones and tablets |
 | <img src="../img/ic/e_clock.png" width="32" height="32" alt=""> | **[4. On-screen buttons](controls/hud.md)**<br>The numbers and buttons around the screen |
 | <img src="../img/ic/e_gear.png" width="32" height="32" alt=""> | **[5. Menu](controls/menu.md)**<br>Saving, photos, fullscreen, export |
-| <img src="../img/ic/e_q.png" width="32" height="32" alt=""> | **[6. Good to know](controls/tips.md)**<br>Autosave, directions, picture hints |
+| <img src="../img/ic/e_q.png" width="32" height="32" alt=""> | **[6. Good to know](controls/tips.md)**<br>Autosave, directions, button names |

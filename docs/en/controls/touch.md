@@ -11,7 +11,7 @@
 | <img src="../../img/ic/i_hoe.png" width="32" height="32" alt=""> | **Tap a hotbar slot** | Pick a tool or item |
 
 - Tapping a person, animal or the ground works like a mouse click.
-- Long-press an on-screen button for a picture explanation.
+- Long-press an on-screen button to see its name.
 - These three are shown once as picture cards on your first day.
 
 ---

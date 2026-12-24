@@ -6,11 +6,11 @@
 
 <img src="../../img/title.webp" width="720" alt="">
 
-The four picture buttons on the title screen: sprout = new game, book = continue, gear = settings, moon and futon = quit.
+The four buttons on the title screen: sprout = new game, book = continue, gear = settings, moon and futon = quit.
 
 A new game starts with a short opening, then you design your look and wake up to your first morning. On day one, things to try appear as picture cards and footprints lead the way.
 
-There is no text in the game. Talk, hints and menus are made of pictures, emote bubbles, gestures and numbers.
+Talk, hints and menus are available in English, Korean, Japanese and Simplified Chinese, alongside pictures, emote bubbles and gestures. The game starts in your browser’s language; change it in the settings.
 
 ---
 

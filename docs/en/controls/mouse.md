@@ -10,7 +10,7 @@
 | **Click an adjacent tile** | Act on that tile |
 | **Click a person or animal** | Walk over and talk / tend to them (people wait for you) |
 | **Wheel** | Cycle hotbar slots |
-| **Hover a button** | Shows what it does as a picture bubble |
+| **Hover a button** | Shows its name |
 
 ---
 

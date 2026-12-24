@@ -8,7 +8,7 @@
   <a href="https://parkrye.github.io/WebProject_WhereTheSeasonsRest/"><b><img src="docs/img/ic/e_walk.png" width="20" height="20" alt=""> Play in your browser</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/parkrye/WebProject_WhereTheSeasonsRest/releases/latest"><img src="docs/img/ic/e_export.png" width="20" height="20" alt=""> Download for offline play</a>
 </p>
-<p align="center">A Touhou Project fan game — a wordless 2D pixel-art life sim<br><sub>Free · No install, runs in the browser · PC & mobile · Saves stay in this browser · Version 0.1.14</sub></p>
+<p align="center">A Touhou Project fan game — a 2D pixel-art life sim about talking and living with the people of Gensokyo<br><sub>Free · No install, runs in the browser · PC & mobile · Saves stay in this browser · Version 0.1.15</sub></p>
 
 ## Guides
 
@@ -32,6 +32,7 @@ Please post in [Discussions](https://github.com/parkrye/WebProject_WhereTheSeaso
 
 ## Version
 
+- 0.1.15
 - 0.1.14
 - 0.1.13
 - 0.1.12

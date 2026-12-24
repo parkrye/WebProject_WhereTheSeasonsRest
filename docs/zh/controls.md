@@ -4,7 +4,7 @@
 
 # 操作说明
 
-游戏中没有文字。本页整理了各个按键和画面按钮的作用。
+本页整理了各个按键和画面按钮的作用。
 
 | | |
 |---|---|
@@ -13,4 +13,4 @@
 | <img src="../img/ic/e_hand.png" width="32" height="32" alt=""> | **[3. 触屏](controls/touch.md)**<br>手机・平板的拖动与手形按钮 |
 | <img src="../img/ic/e_clock.png" width="32" height="32" alt=""> | **[4. 画面按钮](controls/hud.md)**<br>画面四角的数字与按钮 |
 | <img src="../img/ic/e_gear.png" width="32" height="32" alt=""> | **[5. 菜单](controls/menu.md)**<br>存档・照片・全屏・导出 |
-| <img src="../img/ic/e_q.png" width="32" height="32" alt=""> | **[6. 小提示](controls/tips.md)**<br>自动存档、指路、图画说明 |
+| <img src="../img/ic/e_q.png" width="32" height="32" alt=""> | **[6. 小提示](controls/tips.md)**<br>自动存档、指路、按钮名称 |
