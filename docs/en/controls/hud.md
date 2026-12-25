@@ -6,31 +6,31 @@
 
 ### Top left
 
-<img src="../../img/hud_left.png" width="192" alt="">
+<img src="../../img/hud_left.png" width="236" alt="">
 
-1. Season, day, weather, time
-2. Money
-3. Something to try now (picture card)
-4. Appointments / tasks and time left
+1. Season, day, weekday, weather
+2. Time and money
+3. Energy bar — drains as you work, refills when you sleep
+4. Something to try now
+5. Appointments / tasks and time left
 
 ### Top right
 
-<img src="../../img/hud_right.png" width="428" alt="">
+<img src="../../img/hud_right.png" width="300" alt="">
 
-1. Energy bar — drains as you work, refills when you sleep
-2. Sit (chair or floor)
-3. Research
-4. Bag
-5. World map
-6. Menu
-7. Simulation mode on/off
+1. Bag
+2. Research
+3. World map
+4. Settings (menu)
+5. Auto — simulation mode on/off
 
 ### Bottom
 
-<img src="../../img/hud_bar.png" width="406" alt="">
+<img src="../../img/hud_bar.png" width="404" alt="">
 
 1. Empty-hands button
-2. Hotbar, 8 slots — the selected slot is what you hold; numbers are counts
+2. Sit (chair or floor)
+3. Hotbar, 8 slots — the selected slot is what you hold; numbers are counts
 
 ---
 

@@ -17,9 +17,7 @@
 | <kbd>M</kbd> | World map |
 | <kbd>Esc</kbd> | Menu, close windows |
 
-> On your first day the same keys are shown on screen as a keyboard picture.
-
-<img src="../../img/keyhint.png" width="348" alt="">
+> On your first day the same keys are shown on screen.
 
 ---
 
