@@ -125,13 +125,13 @@
     const legend = list => `<ol class="legend">${list.map(x => `<li>${esc(x)}</li>`).join('')}</ol>`
     const shot = (src, w, h) => `<div class="inline-shot"><img src="img/${src}" alt="" width="${w}" height="${h}"></div>`
     switch (id) {
-      case 'kb': return `<table class="keys">${rows(C.kb)}</table><p class="note">${esc(C.kbNote)}</p>${shot('keyhint.png', 232, 146)}`
+      case 'kb': return `<table class="keys">${rows(C.kb)}</table><p class="note">${esc(C.kbNote)}</p>`
       case 'mouse': return `<table class="keys">${C.mouse.map(([k, v]) => `<tr><td><b>${esc(k)}</b></td><td>${esc(v)}</td></tr>`).join('')}</table>`
       case 'touch': return `<div class="touch">${C.touch.map(([, how, what], i) => `<div>${ic(TOUCH_IC[i], 'l')}<b>${esc(how)}</b><br>${esc(what)}</div>`).join('')}</div>
         <ul>${C.touchMore.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`
-      case 'hud': return `<h3>${esc(C.hudLeft)}</h3>${shot('hud_left.png', 192, 188)}${legend(C.hudLeftList)}
-        <h3>${esc(C.hudRight)}</h3>${shot('hud_right.png', 428, 54)}${legend(C.hudRightList)}
-        <h3>${esc(C.hudBar)}</h3>${shot('hud_bar.png', 406, 112)}${legend(C.hudBarList)}`
+      case 'hud': return `<h3>${esc(C.hudLeft)}</h3>${shot('hud_left.png', 236, 226)}${legend(C.hudLeftList)}
+        <h3>${esc(C.hudRight)}</h3>${shot('hud_right.png', 300, 60)}${legend(C.hudRightList)}
+        <h3>${esc(C.hudBar)}</h3>${shot('hud_bar.png', 404, 100)}${legend(C.hudBarList)}`
       case 'menu': return `<p class="note">${esc(C.menuH)}</p><ul class="icons">${C.menu.map(([, t], i) => `<li>${ic(MENU_IC[i] || 'e_gear')}<span>${esc(t)}</span></li>`).join('')}</ul>`
       case 'tips': return `<ul>${C.tips.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`
     }
